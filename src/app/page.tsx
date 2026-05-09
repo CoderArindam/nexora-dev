@@ -1,12 +1,9 @@
 import { Button } from "@/components/ui/button";
-
-const Page = () => {
+import { prisma } from "@/lib/db";
+const Page = async () => {
   return (
     <div className="font-bold text-rose-500">
-      hello world
-      <div>
-        <Button variant="destructive">Sign up</Button>
-      </div>
+      <div>Hello World</div>
     </div>
   );
 };
